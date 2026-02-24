@@ -29,6 +29,33 @@
              */
 
             #endregion
+
+
+            #region Question02_Part01
+
+            /*
+             Answer the following questions about access modifiers and sealed:
+
+                a) A parent class has a protected field. Can a child class in a different assembly access it? What about through an object instance from outside?
+                b) What is the difference between protected internal and private protected?
+                c) What does the sealed keyword do when applied to a class? What about when applied to a method?
+                d) Can you create an object from a sealed class using new? Why or why not?
+             
+             */
+
+            //Answer the following questions about access modifiers and sealed:
+            /*
+             a) No, child class in different assembly cannot access protected field directly but it can access it through inheritance and object instance from outside cannot access the protected field at all
+             
+            b) the difference is private protected is the member is accessible within the same class but protected internal is accessible within its own assembly
+             
+            c) When applied to a class the sealed keyword prevents other classes from inheriting from it. When applied to a method, it prevents the method from being overridden in derived classes
+
+            d) yes i can creat an object from a sealed class using new because the sealde only prevents inheritance but does not prevent making an instance of the class using new
+             */
+
+
+            #endregion
         }
     }
 }
